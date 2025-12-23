@@ -1,0 +1,925 @@
+// =============================================================================
+// VAZIR FONT FAMILY - @font-face declarations
+// =============================================================================
+
+@font-face {
+    font-family: 'Vazirmatn';
+    src: url('./fonts/vazir/Vazirmatn[wght].woff2') format('woff2-variations');
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Vazirmatn';
+    src: url('./fonts/vazir/Vazirmatn-Thin.woff2') format('woff2');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Vazirmatn';
+    src: url('./fonts/vazir/Vazirmatn-ExtraLight.woff2') format('woff2');
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Vazirmatn';
+    src: url('./fonts/vazir/Vazirmatn-Light.woff2') format('woff2');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Vazirmatn';
+    src: url('./fonts/vazir/Vazirmatn-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Vazirmatn';
+    src: url('./fonts/vazir/Vazirmatn-Medium.woff2') format('woff2');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Vazirmatn';
+    src: url('./fonts/vazir/Vazirmatn-SemiBold.woff2') format('woff2');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Vazirmatn';
+    src: url('./fonts/vazir/Vazirmatn-Bold.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Vazirmatn';
+    src: url('./fonts/vazir/Vazirmatn-ExtraBold.woff2') format('woff2');
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Vazirmatn';
+    src: url('./fonts/vazir/Vazirmatn-Black.woff2') format('woff2');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+// =============================================================================
+// FARSI LANGUAGE FONT OVERRIDE
+// =============================================================================
+
+html[lang='fa'] {
+    #app {
+        font-family: 'Vazirmatn', 'Twemoji Country Flags', Tahoma, Arial, sans-serif;
+    }
+    
+    body, input, textarea, select, button {
+        font-family: 'Vazirmatn', 'Twemoji Country Flags', Tahoma, Arial, sans-serif;
+    }
+}
+
+// =============================================================================
+// GLOBAL RTL SUPPORT
+// =============================================================================
+
+html[dir='rtl'] {
+    // Base direction
+    direction: rtl !important;
+    text-align: right !important;
+
+    body {
+        direction: rtl !important;
+        text-align: right !important;
+    }
+
+    #app {
+        direction: rtl !important;
+        text-align: right !important;
+    }
+
+    // ==========================================================================
+    // BOOTSTRAP CORE OVERRIDES
+    // ==========================================================================
+
+    // Container & Layout
+    .container,
+    .container-fluid,
+    .container-sm,
+    .container-md,
+    .container-lg,
+    .container-xl,
+    .container-xxl {
+        text-align: right !important;
+    }
+
+    // Row reverse for RTL grid - CRITICAL for layout
+    .row {
+        flex-direction: row-reverse !important;
+    }
+    
+    // Prevent double-reverse on nested rows if needed
+    .row .row {
+        flex-direction: row-reverse !important;
+    }
+
+    // ==========================================================================
+    // MARGIN UTILITIES - Flip horizontal margins
+    // ==========================================================================
+    
+    .ms-0 { margin-right: 0 !important; margin-left: unset !important; }
+    .ms-1 { margin-right: 0.25rem !important; margin-left: unset !important; }
+    .ms-2 { margin-right: 0.5rem !important; margin-left: unset !important; }
+    .ms-3 { margin-right: 1rem !important; margin-left: unset !important; }
+    .ms-4 { margin-right: 1.5rem !important; margin-left: unset !important; }
+    .ms-5 { margin-right: 3rem !important; margin-left: unset !important; }
+    .ms-auto { margin-right: auto !important; margin-left: unset !important; }
+
+    .me-0 { margin-left: 0 !important; margin-right: unset !important; }
+    .me-1 { margin-left: 0.25rem !important; margin-right: unset !important; }
+    .me-2 { margin-left: 0.5rem !important; margin-right: unset !important; }
+    .me-3 { margin-left: 1rem !important; margin-right: unset !important; }
+    .me-4 { margin-left: 1.5rem !important; margin-right: unset !important; }
+    .me-5 { margin-left: 3rem !important; margin-right: unset !important; }
+    .me-auto { margin-left: auto !important; margin-right: unset !important; }
+
+    // ==========================================================================
+    // PADDING UTILITIES - Flip horizontal padding
+    // ==========================================================================
+    
+    .ps-0 { padding-right: 0 !important; padding-left: unset !important; }
+    .ps-1 { padding-right: 0.25rem !important; padding-left: unset !important; }
+    .ps-2 { padding-right: 0.5rem !important; padding-left: unset !important; }
+    .ps-3 { padding-right: 1rem !important; padding-left: unset !important; }
+    .ps-4 { padding-right: 1.5rem !important; padding-left: unset !important; }
+    .ps-5 { padding-right: 3rem !important; padding-left: unset !important; }
+
+    .pe-0 { padding-left: 0 !important; padding-right: unset !important; }
+    .pe-1 { padding-left: 0.25rem !important; padding-right: unset !important; }
+    .pe-2 { padding-left: 0.5rem !important; padding-right: unset !important; }
+    .pe-3 { padding-left: 1rem !important; padding-right: unset !important; }
+    .pe-4 { padding-left: 1.5rem !important; padding-right: unset !important; }
+    .pe-5 { padding-left: 3rem !important; padding-right: unset !important; }
+
+    // ==========================================================================
+    // TEXT ALIGNMENT
+    // ==========================================================================
+    
+    .text-start { text-align: right !important; }
+    .text-end { text-align: left !important; }
+    .text-center { text-align: center !important; }
+
+    // ==========================================================================
+    // FLOAT UTILITIES
+    // ==========================================================================
+    
+    .float-start { float: right !important; }
+    .float-end { float: left !important; }
+
+    // ==========================================================================
+    // FLEXBOX UTILITIES FOR RTL
+    // ==========================================================================
+    
+    .d-flex {
+        &.flex-row {
+            flex-direction: row-reverse !important;
+        }
+    }
+    
+    .justify-content-start {
+        justify-content: flex-end !important;
+    }
+    
+    .justify-content-end {
+        justify-content: flex-start !important;
+    }
+
+    // Header specific - ensure logo and nav are flipped
+    header {
+        .d-flex {
+            flex-direction: row-reverse !important;
+        }
+        
+        .me-md-auto {
+            margin-left: auto !important;
+            margin-right: 0 !important;
+        }
+        
+        .ms-auto {
+            margin-right: auto !important;
+            margin-left: 0 !important;
+        }
+    }
+
+    // ==========================================================================
+    // BORDER UTILITIES
+    // ==========================================================================
+    
+    .border-start { border-right: var(--bs-border-width) var(--bs-border-style) var(--bs-border-color) !important; border-left: 0 !important; }
+    .border-end { border-left: var(--bs-border-width) var(--bs-border-style) var(--bs-border-color) !important; border-right: 0 !important; }
+    .border-start-0 { border-right: 0 !important; }
+    .border-end-0 { border-left: 0 !important; }
+
+    .rounded-start { 
+        border-top-right-radius: var(--bs-border-radius) !important;
+        border-bottom-right-radius: var(--bs-border-radius) !important;
+        border-top-left-radius: 0 !important;
+        border-bottom-left-radius: 0 !important;
+    }
+    .rounded-end { 
+        border-top-left-radius: var(--bs-border-radius) !important;
+        border-bottom-left-radius: var(--bs-border-radius) !important;
+        border-top-right-radius: 0 !important;
+        border-bottom-right-radius: 0 !important;
+    }
+
+    // ==========================================================================
+    // FORMS
+    // ==========================================================================
+    
+    .form-control,
+    .form-select {
+        text-align: right !important;
+    }
+
+    .form-check {
+        padding-left: 0 !important;
+        padding-right: 1.5em !important;
+        text-align: right !important;
+    }
+
+    .form-check-input {
+        float: right !important;
+        margin-left: 0 !important;
+        margin-right: -1.5em !important;
+    }
+
+    .form-switch {
+        padding-left: 0 !important;
+        padding-right: 2.5em !important;
+
+        .form-check-input {
+            margin-right: -2.5em !important;
+            margin-left: 0 !important;
+        }
+    }
+    
+    .form-check-label {
+        margin-right: 0.5em !important;
+    }
+
+    .form-floating > label {
+        right: 0 !important;
+        left: auto !important;
+        padding-right: 0.75rem !important;
+        padding-left: 0 !important;
+    }
+
+    .form-select {
+        background-position: left 0.75rem center !important;
+        padding-left: 2.25rem !important;
+        padding-right: 0.75rem !important;
+    }
+    
+    label.form-label {
+        text-align: right !important;
+        display: block !important;
+    }
+
+    .input-group {
+        > :not(:first-child):not(.dropdown-menu):not(.valid-tooltip):not(.valid-feedback):not(.invalid-tooltip):not(.invalid-feedback) {
+            border-top-right-radius: 0;
+            border-bottom-right-radius: 0;
+            border-top-left-radius: var(--bs-border-radius);
+            border-bottom-left-radius: var(--bs-border-radius);
+        }
+
+        > :not(:last-child):not(.dropdown-toggle):not(.dropdown-menu):not(.form-floating) {
+            border-top-left-radius: 0;
+            border-bottom-left-radius: 0;
+            border-top-right-radius: var(--bs-border-radius);
+            border-bottom-right-radius: var(--bs-border-radius);
+        }
+
+        .input-group-text {
+            &:first-child {
+                border-top-left-radius: 0;
+                border-bottom-left-radius: 0;
+                border-top-right-radius: var(--bs-border-radius);
+                border-bottom-right-radius: var(--bs-border-radius);
+            }
+            &:last-child {
+                border-top-right-radius: 0;
+                border-bottom-right-radius: 0;
+                border-top-left-radius: var(--bs-border-radius);
+                border-bottom-left-radius: var(--bs-border-radius);
+            }
+        }
+    }
+
+    // ==========================================================================
+    // BUTTONS
+    // ==========================================================================
+    
+    .btn-group {
+        direction: rtl;
+        
+        > .btn:not(:last-child):not(.dropdown-toggle),
+        > .btn-group:not(:last-child) > .btn {
+            border-top-right-radius: var(--bs-border-radius);
+            border-bottom-right-radius: var(--bs-border-radius);
+            border-top-left-radius: 0;
+            border-bottom-left-radius: 0;
+        }
+
+        > .btn:nth-child(n + 3),
+        > :not(.btn-check) + .btn,
+        > .btn-group:not(:first-child) > .btn {
+            border-top-left-radius: var(--bs-border-radius);
+            border-bottom-left-radius: var(--bs-border-radius);
+            border-top-right-radius: 0;
+            border-bottom-right-radius: 0;
+        }
+    }
+
+    .btn-close {
+        margin-left: 0;
+        margin-right: auto;
+    }
+
+    // ==========================================================================
+    // DROPDOWNS
+    // ==========================================================================
+    
+    .dropdown-menu {
+        text-align: right !important;
+        right: 0 !important;
+        left: auto !important;
+    }
+
+    .dropdown-menu-end {
+        right: auto !important;
+        left: 0 !important;
+    }
+
+    .dropdown-item {
+        text-align: right !important;
+    }
+    
+    .dropdown-toggle::after {
+        margin-left: 0 !important;
+        margin-right: 0.255em !important;
+    }
+
+    // ==========================================================================
+    // NAVS & TABS
+    // ==========================================================================
+    
+    .nav {
+        padding-right: 0 !important;
+        padding-left: 0 !important;
+    }
+
+    .navbar-nav {
+        padding-right: 0 !important;
+        flex-direction: row-reverse !important;
+    }
+
+    .navbar-collapse {
+        text-align: right !important;
+    }
+
+    .navbar-toggler {
+        margin-left: 0 !important;
+        margin-right: auto !important;
+    }
+
+    .nav-tabs,
+    .nav-pills {
+        padding-right: 0 !important;
+        padding-left: 0 !important;
+    }
+    
+    // Navigation items
+    .nav-item {
+        text-align: right !important;
+    }
+    
+    .nav-link {
+        text-align: right !important;
+    }
+
+    // ==========================================================================
+    // BREADCRUMB
+    // ==========================================================================
+    
+    .breadcrumb {
+        padding-right: 0;
+    }
+
+    .breadcrumb-item + .breadcrumb-item {
+        padding-left: 0;
+        padding-right: var(--bs-breadcrumb-item-padding-x);
+
+        &::before {
+            float: right;
+            padding-left: var(--bs-breadcrumb-item-padding-x);
+            padding-right: 0;
+        }
+    }
+
+    // ==========================================================================
+    // PAGINATION
+    // ==========================================================================
+    
+    .pagination {
+        padding-right: 0;
+    }
+
+    .page-item:first-child .page-link {
+        border-top-left-radius: 0;
+        border-bottom-left-radius: 0;
+        border-top-right-radius: var(--bs-pagination-border-radius);
+        border-bottom-right-radius: var(--bs-pagination-border-radius);
+    }
+
+    .page-item:last-child .page-link {
+        border-top-right-radius: 0;
+        border-bottom-right-radius: 0;
+        border-top-left-radius: var(--bs-pagination-border-radius);
+        border-bottom-left-radius: var(--bs-pagination-border-radius);
+    }
+
+    // ==========================================================================
+    // LIST GROUP
+    // ==========================================================================
+    
+    .list-group {
+        padding-right: 0 !important;
+        padding-left: 0 !important;
+        text-align: right !important;
+    }
+    
+    .list-group-item {
+        text-align: right !important;
+    }
+
+    .list-group-horizontal {
+        flex-direction: row-reverse !important;
+    }
+
+    // ==========================================================================
+    // CARDS
+    // ==========================================================================
+    
+    .card {
+        text-align: right;
+    }
+
+    // ==========================================================================
+    // MODALS
+    // ==========================================================================
+    
+    .modal-header {
+        .btn-close {
+            margin: calc(-.5 * var(--bs-modal-header-padding-y)) auto calc(-.5 * var(--bs-modal-header-padding-y)) calc(-.5 * var(--bs-modal-header-padding-x));
+        }
+    }
+
+    .modal-footer {
+        > * {
+            margin-left: 0;
+            margin-right: .25rem;
+
+            &:first-child {
+                margin-right: 0;
+            }
+        }
+    }
+
+    // ==========================================================================
+    // ALERTS
+    // ==========================================================================
+    
+    .alert-dismissible {
+        padding-left: 3rem;
+        padding-right: var(--bs-alert-padding-x);
+
+        .btn-close {
+            left: 0;
+            right: auto;
+        }
+    }
+
+    // ==========================================================================
+    // BADGE
+    // ==========================================================================
+    
+    .badge {
+        margin-left: 0.25rem;
+        margin-right: 0;
+    }
+
+    // ==========================================================================
+    // PROGRESS
+    // ==========================================================================
+    
+    .progress-bar {
+        text-align: right;
+    }
+
+    // ==========================================================================
+    // TOAST
+    // ==========================================================================
+    
+    .toast-header {
+        .btn-close {
+            margin-left: calc(-.5 * var(--bs-toast-padding-x));
+            margin-right: var(--bs-toast-padding-x);
+        }
+    }
+
+    // ==========================================================================
+    // ACCORDION
+    // ==========================================================================
+    
+    .accordion-button {
+        text-align: right;
+
+        &::after {
+            margin-left: 0;
+            margin-right: auto;
+        }
+    }
+
+    // ==========================================================================
+    // OFFCANVAS
+    // ==========================================================================
+    
+    .offcanvas-start {
+        right: 0;
+        left: auto;
+        transform: translateX(100%);
+    }
+
+    .offcanvas-end {
+        left: 0;
+        right: auto;
+        transform: translateX(-100%);
+    }
+
+    // ==========================================================================
+    // TABLES
+    // ==========================================================================
+    
+    table {
+        direction: rtl !important;
+    }
+    
+    table, th, td {
+        text-align: right !important;
+    }
+    
+    thead, tbody, tfoot, tr {
+        text-align: right !important;
+    }
+
+    // ==========================================================================
+    // UPTIME KUMA SPECIFIC COMPONENTS
+    // ==========================================================================
+
+    // Monitor List
+    .monitor-list {
+        .item {
+            padding: 13px 15px 10px 15px;
+            text-align: right !important;
+        }
+
+        .tags {
+            margin-right: -0.25rem !important;
+            margin-left: 0 !important;
+        }
+    }
+
+    // Status Page Title
+    .title-flex {
+        flex-direction: row-reverse !important;
+        justify-content: flex-end !important;
+    }
+    
+    // Status Page Header with logo
+    h1.title-flex,
+    .title-flex {
+        flex-direction: row-reverse !important;
+        
+        .logo {
+            margin-left: 0.5rem !important;
+            margin-right: 0 !important;
+        }
+    }
+
+    // Sidebar (Status Page Edit Mode)
+    .sidebar {
+        right: 0 !important;
+        left: auto !important;
+        border-left: 1px solid #ededed !important;
+        border-right: none !important;
+
+        .sidebar-footer {
+            right: 0 !important;
+            left: auto !important;
+            border-left: 1px solid #ededed !important;
+            border-right: none !important;
+        }
+    }
+
+    .main.edit {
+        margin-right: 300px !important;
+        margin-left: 0 !important;
+    }
+    
+    // Dashboard Layout - Monitor list on right side
+    .container-fluid > .row {
+        flex-direction: row-reverse !important;
+    }
+
+    // Dropdown Clear Data
+    .dropdown-clear-data {
+        float: left;
+
+        ul {
+            padding-right: 0;
+        }
+    }
+
+    // Tags
+    .tags > div:first-child {
+        margin-right: 0 !important;
+        margin-left: auto;
+    }
+
+    // Monitor ID
+    .monitor-id {
+        margin-right: 0.3em;
+        margin-left: 0;
+    }
+
+    // Cert Info
+    .cert-info-warn {
+        margin-right: 4px;
+        margin-left: 0;
+    }
+
+    // Status Maintenance
+    .status-maintenance {
+        margin-left: 5px;
+        margin-right: 0;
+    }
+
+    // Icon Upload (Logo wrapper)
+    .logo-wrapper {
+        .icon-upload {
+            right: -14px;
+            left: auto;
+        }
+    }
+
+    // Fixed Bottom Bar
+    .fixed-bottom-bar {
+        margin-right: -20px;
+        margin-left: -20px;
+    }
+
+    // Heartbeat Bar
+    .hp-bar-big {
+        direction: ltr; // Keep heartbeat visualization LTR
+    }
+
+    // Action buttons
+    .action {
+        margin-left: 0;
+    }
+
+    // Multiselect
+    ul.multiselect__content {
+        padding-right: 0 !important;
+        padding-left: 0 !important;
+    }
+
+    .multiselect {
+        text-align: right;
+    }
+
+    .multiselect__tags {
+        padding: 8px 8px 0 40px;
+    }
+
+    .multiselect__select {
+        right: auto;
+        left: 1px;
+    }
+
+    .multiselect__option {
+        text-align: right;
+    }
+
+    // Domain Name List
+    .domain-name-list {
+        li {
+            padding: 10px 10px 10px 0;
+        }
+    }
+
+    // Settings Subheading
+    h5.settings-subheading::after {
+        margin-right: 0;
+    }
+
+    // Toast Container Position
+    .Vue-Toastification__container.bottom-right {
+        right: auto;
+        left: 1em;
+    }
+
+    // Transitions - Flip horizontal animations
+    .slide-fade-right-enter-from,
+    .slide-fade-right-leave-to {
+        transform: translateX(-50px);
+    }
+
+    // Code Editors
+    .code-editor, .css-editor {
+        direction: ltr;
+        text-align: left;
+    }
+
+    .prism-editor__container {
+        direction: ltr;
+        text-align: left;
+    }
+
+    // ==========================================================================
+    // DARK THEME RTL ADJUSTMENTS
+    // ==========================================================================
+    
+    &.dark {
+        .sidebar {
+            border-left-color: $dark-border-color;
+
+            .sidebar-footer {
+                border-left-color: $dark-border-color;
+            }
+        }
+    }
+}
+
+// =============================================================================
+// RESPONSIVE RTL ADJUSTMENTS
+// =============================================================================
+
+@media (min-width: 576px) {
+    html[dir='rtl'] {
+        .ms-sm-0 { margin-right: 0 !important; margin-left: unset !important; }
+        .ms-sm-1 { margin-right: 0.25rem !important; margin-left: unset !important; }
+        .ms-sm-2 { margin-right: 0.5rem !important; margin-left: unset !important; }
+        .ms-sm-3 { margin-right: 1rem !important; margin-left: unset !important; }
+        .ms-sm-4 { margin-right: 1.5rem !important; margin-left: unset !important; }
+        .ms-sm-5 { margin-right: 3rem !important; margin-left: unset !important; }
+        .ms-sm-auto { margin-right: auto !important; margin-left: unset !important; }
+
+        .me-sm-0 { margin-left: 0 !important; margin-right: unset !important; }
+        .me-sm-1 { margin-left: 0.25rem !important; margin-right: unset !important; }
+        .me-sm-2 { margin-left: 0.5rem !important; margin-right: unset !important; }
+        .me-sm-3 { margin-left: 1rem !important; margin-right: unset !important; }
+        .me-sm-4 { margin-left: 1.5rem !important; margin-right: unset !important; }
+        .me-sm-5 { margin-left: 3rem !important; margin-right: unset !important; }
+        .me-sm-auto { margin-left: auto !important; margin-right: unset !important; }
+
+        .text-sm-start { text-align: right !important; }
+        .text-sm-end { text-align: left !important; }
+
+        .float-sm-start { float: right !important; }
+        .float-sm-end { float: left !important; }
+    }
+}
+
+@media (min-width: 768px) {
+    html[dir='rtl'] {
+        .ms-md-0 { margin-right: 0 !important; margin-left: unset !important; }
+        .ms-md-1 { margin-right: 0.25rem !important; margin-left: unset !important; }
+        .ms-md-2 { margin-right: 0.5rem !important; margin-left: unset !important; }
+        .ms-md-3 { margin-right: 1rem !important; margin-left: unset !important; }
+        .ms-md-4 { margin-right: 1.5rem !important; margin-left: unset !important; }
+        .ms-md-5 { margin-right: 3rem !important; margin-left: unset !important; }
+        .ms-md-auto { margin-right: auto !important; margin-left: unset !important; }
+
+        .me-md-0 { margin-left: 0 !important; margin-right: unset !important; }
+        .me-md-1 { margin-left: 0.25rem !important; margin-right: unset !important; }
+        .me-md-2 { margin-left: 0.5rem !important; margin-right: unset !important; }
+        .me-md-3 { margin-left: 1rem !important; margin-right: unset !important; }
+        .me-md-4 { margin-left: 1.5rem !important; margin-right: unset !important; }
+        .me-md-5 { margin-left: 3rem !important; margin-right: unset !important; }
+        .me-md-auto { margin-left: auto !important; margin-right: unset !important; }
+
+        .text-md-start { text-align: right !important; }
+        .text-md-end { text-align: left !important; }
+
+        .float-md-start { float: right !important; }
+        .float-md-end { float: left !important; }
+    }
+}
+
+@media (min-width: 992px) {
+    html[dir='rtl'] {
+        .ms-lg-0 { margin-right: 0 !important; margin-left: unset !important; }
+        .ms-lg-1 { margin-right: 0.25rem !important; margin-left: unset !important; }
+        .ms-lg-2 { margin-right: 0.5rem !important; margin-left: unset !important; }
+        .ms-lg-3 { margin-right: 1rem !important; margin-left: unset !important; }
+        .ms-lg-4 { margin-right: 1.5rem !important; margin-left: unset !important; }
+        .ms-lg-5 { margin-right: 3rem !important; margin-left: unset !important; }
+        .ms-lg-auto { margin-right: auto !important; margin-left: unset !important; }
+
+        .me-lg-0 { margin-left: 0 !important; margin-right: unset !important; }
+        .me-lg-1 { margin-left: 0.25rem !important; margin-right: unset !important; }
+        .me-lg-2 { margin-left: 0.5rem !important; margin-right: unset !important; }
+        .me-lg-3 { margin-left: 1rem !important; margin-right: unset !important; }
+        .me-lg-4 { margin-left: 1.5rem !important; margin-right: unset !important; }
+        .me-lg-5 { margin-left: 3rem !important; margin-right: unset !important; }
+        .me-lg-auto { margin-left: auto !important; margin-right: unset !important; }
+
+        .text-lg-start { text-align: right !important; }
+        .text-lg-end { text-align: left !important; }
+
+        .float-lg-start { float: right !important; }
+        .float-lg-end { float: left !important; }
+    }
+}
+
+@media (min-width: 1200px) {
+    html[dir='rtl'] {
+        .ms-xl-0 { margin-right: 0 !important; margin-left: unset !important; }
+        .ms-xl-1 { margin-right: 0.25rem !important; margin-left: unset !important; }
+        .ms-xl-2 { margin-right: 0.5rem !important; margin-left: unset !important; }
+        .ms-xl-3 { margin-right: 1rem !important; margin-left: unset !important; }
+        .ms-xl-4 { margin-right: 1.5rem !important; margin-left: unset !important; }
+        .ms-xl-5 { margin-right: 3rem !important; margin-left: unset !important; }
+        .ms-xl-auto { margin-right: auto !important; margin-left: unset !important; }
+
+        .me-xl-0 { margin-left: 0 !important; margin-right: unset !important; }
+        .me-xl-1 { margin-left: 0.25rem !important; margin-right: unset !important; }
+        .me-xl-2 { margin-left: 0.5rem !important; margin-right: unset !important; }
+        .me-xl-3 { margin-left: 1rem !important; margin-right: unset !important; }
+        .me-xl-4 { margin-left: 1.5rem !important; margin-right: unset !important; }
+        .me-xl-5 { margin-left: 3rem !important; margin-right: unset !important; }
+        .me-xl-auto { margin-left: auto !important; margin-right: unset !important; }
+
+        .text-xl-start { text-align: right !important; }
+        .text-xl-end { text-align: left !important; }
+
+        .float-xl-start { float: right !important; }
+        .float-xl-end { float: left !important; }
+    }
+}
+
+@media (min-width: 1400px) {
+    html[dir='rtl'] {
+        .ms-xxl-0 { margin-right: 0 !important; margin-left: unset !important; }
+        .ms-xxl-1 { margin-right: 0.25rem !important; margin-left: unset !important; }
+        .ms-xxl-2 { margin-right: 0.5rem !important; margin-left: unset !important; }
+        .ms-xxl-3 { margin-right: 1rem !important; margin-left: unset !important; }
+        .ms-xxl-4 { margin-right: 1.5rem !important; margin-left: unset !important; }
+        .ms-xxl-5 { margin-right: 3rem !important; margin-left: unset !important; }
+        .ms-xxl-auto { margin-right: auto !important; margin-left: unset !important; }
+
+        .me-xxl-0 { margin-left: 0 !important; margin-right: unset !important; }
+        .me-xxl-1 { margin-left: 0.25rem !important; margin-right: unset !important; }
+        .me-xxl-2 { margin-left: 0.5rem !important; margin-right: unset !important; }
+        .me-xxl-3 { margin-left: 1rem !important; margin-right: unset !important; }
+        .me-xxl-4 { margin-left: 1.5rem !important; margin-right: unset !important; }
+        .me-xxl-5 { margin-left: 3rem !important; margin-right: unset !important; }
+        .me-xxl-auto { margin-left: auto !important; margin-right: unset !important; }
+
+        .text-xxl-start { text-align: right !important; }
+        .text-xxl-end { text-align: left !important; }
+
+        .float-xxl-start { float: right !important; }
+        .float-xxl-end { float: left !important; }
+    }
+}
