@@ -648,3 +648,182 @@ $shadow-box-padding: 20px;
 // Localization
 
 @import "localization.scss";
+
+// =============================================================================
+// RTL SUPPORT - Must be at the very end to override everything
+// =============================================================================
+
+html[dir='rtl'] {
+    direction: rtl !important;
+    text-align: right !important;
+}
+
+html[dir='rtl'] body {
+    direction: rtl !important;
+    text-align: right !important;
+}
+
+html[dir='rtl'] #app {
+    direction: rtl !important;
+    text-align: right !important;
+}
+
+// Grid layout reverse
+html[dir='rtl'] .row {
+    flex-direction: row-reverse !important;
+}
+
+// Margin utilities
+html[dir='rtl'] .ms-0 { margin-right: 0 !important; margin-left: unset !important; }
+html[dir='rtl'] .ms-1 { margin-right: 0.25rem !important; margin-left: unset !important; }
+html[dir='rtl'] .ms-2 { margin-right: 0.5rem !important; margin-left: unset !important; }
+html[dir='rtl'] .ms-3 { margin-right: 1rem !important; margin-left: unset !important; }
+html[dir='rtl'] .ms-4 { margin-right: 1.5rem !important; margin-left: unset !important; }
+html[dir='rtl'] .ms-5 { margin-right: 3rem !important; margin-left: unset !important; }
+html[dir='rtl'] .ms-auto { margin-right: auto !important; margin-left: unset !important; }
+
+html[dir='rtl'] .me-0 { margin-left: 0 !important; margin-right: unset !important; }
+html[dir='rtl'] .me-1 { margin-left: 0.25rem !important; margin-right: unset !important; }
+html[dir='rtl'] .me-2 { margin-left: 0.5rem !important; margin-right: unset !important; }
+html[dir='rtl'] .me-3 { margin-left: 1rem !important; margin-right: unset !important; }
+html[dir='rtl'] .me-4 { margin-left: 1.5rem !important; margin-right: unset !important; }
+html[dir='rtl'] .me-5 { margin-left: 3rem !important; margin-right: unset !important; }
+html[dir='rtl'] .me-auto { margin-left: auto !important; margin-right: unset !important; }
+html[dir='rtl'] .me-md-auto { margin-left: auto !important; margin-right: 0 !important; }
+
+// Padding utilities
+html[dir='rtl'] .ps-0 { padding-right: 0 !important; padding-left: unset !important; }
+html[dir='rtl'] .ps-1 { padding-right: 0.25rem !important; padding-left: unset !important; }
+html[dir='rtl'] .ps-2 { padding-right: 0.5rem !important; padding-left: unset !important; }
+html[dir='rtl'] .ps-3 { padding-right: 1rem !important; padding-left: unset !important; }
+html[dir='rtl'] .ps-4 { padding-right: 1.5rem !important; padding-left: unset !important; }
+html[dir='rtl'] .ps-5 { padding-right: 3rem !important; padding-left: unset !important; }
+
+html[dir='rtl'] .pe-0 { padding-left: 0 !important; padding-right: unset !important; }
+html[dir='rtl'] .pe-1 { padding-left: 0.25rem !important; padding-right: unset !important; }
+html[dir='rtl'] .pe-2 { padding-left: 0.5rem !important; padding-right: unset !important; }
+html[dir='rtl'] .pe-3 { padding-left: 1rem !important; padding-right: unset !important; }
+html[dir='rtl'] .pe-4 { padding-left: 1.5rem !important; padding-right: unset !important; }
+html[dir='rtl'] .pe-5 { padding-left: 3rem !important; padding-right: unset !important; }
+
+// Text alignment
+html[dir='rtl'] .text-start { text-align: right !important; }
+html[dir='rtl'] .text-end { text-align: left !important; }
+
+// Float utilities
+html[dir='rtl'] .float-start { float: right !important; }
+html[dir='rtl'] .float-end { float: left !important; }
+
+// Forms
+html[dir='rtl'] .form-control,
+html[dir='rtl'] .form-select {
+    text-align: right !important;
+}
+
+html[dir='rtl'] .form-check {
+    padding-left: 0 !important;
+    padding-right: 1.5em !important;
+}
+
+html[dir='rtl'] .form-check-input {
+    float: right !important;
+    margin-left: 0 !important;
+    margin-right: -1.5em !important;
+}
+
+html[dir='rtl'] .form-switch {
+    padding-left: 0 !important;
+    padding-right: 2.5em !important;
+}
+
+html[dir='rtl'] .form-switch .form-check-input {
+    margin-right: -2.5em !important;
+    margin-left: 0 !important;
+}
+
+html[dir='rtl'] .form-select {
+    background-position: left 0.75rem center !important;
+    padding-left: 2.25rem !important;
+    padding-right: 0.75rem !important;
+}
+
+// Header
+html[dir='rtl'] header .d-flex {
+    flex-direction: row-reverse !important;
+}
+
+// Navigation
+html[dir='rtl'] .nav,
+html[dir='rtl'] .nav-pills,
+html[dir='rtl'] .nav-tabs {
+    padding-right: 0 !important;
+}
+
+// Lists
+html[dir='rtl'] .list-group {
+    padding-right: 0 !important;
+}
+
+html[dir='rtl'] ul {
+    padding-right: 0 !important;
+}
+
+// Tables
+html[dir='rtl'] table,
+html[dir='rtl'] th,
+html[dir='rtl'] td {
+    text-align: right !important;
+}
+
+// Dropdowns
+html[dir='rtl'] .dropdown-menu {
+    text-align: right !important;
+    right: 0 !important;
+    left: auto !important;
+}
+
+html[dir='rtl'] .dropdown-item {
+    text-align: right !important;
+}
+
+// Input groups
+html[dir='rtl'] .input-group > :not(:first-child):not(.dropdown-menu):not(.valid-tooltip):not(.valid-feedback):not(.invalid-tooltip):not(.invalid-feedback) {
+    border-top-right-radius: 0 !important;
+    border-bottom-right-radius: 0 !important;
+    border-top-left-radius: var(--bs-border-radius) !important;
+    border-bottom-left-radius: var(--bs-border-radius) !important;
+}
+
+html[dir='rtl'] .input-group > :not(:last-child):not(.dropdown-toggle):not(.dropdown-menu):not(.form-floating) {
+    border-top-left-radius: 0 !important;
+    border-bottom-left-radius: 0 !important;
+    border-top-right-radius: var(--bs-border-radius) !important;
+    border-bottom-right-radius: var(--bs-border-radius) !important;
+}
+
+// Alerts
+html[dir='rtl'] .alert-dismissible {
+    padding-left: 3rem !important;
+    padding-right: var(--bs-alert-padding-x) !important;
+}
+
+html[dir='rtl'] .alert-dismissible .btn-close {
+    left: 0 !important;
+    right: auto !important;
+}
+
+// Modals
+html[dir='rtl'] .modal-header .btn-close {
+    margin-left: calc(-.5 * var(--bs-modal-header-padding-x)) !important;
+    margin-right: auto !important;
+}
+
+// Monitor list
+html[dir='rtl'] .monitor-list .item {
+    text-align: right !important;
+}
+
+html[dir='rtl'] .monitor-list .tags {
+    margin-right: -0.25rem !important;
+    margin-left: 0 !important;
+}
